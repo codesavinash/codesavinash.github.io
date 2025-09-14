@@ -33,7 +33,7 @@ export default function Socials() {
   return (
     <div className="mt-6 flex gap-4">
       <a
-        href="https://github.com/Ayushdas1904"
+        href="https://github.com/codesavinash"
         target="_blank"
         rel="noopener noreferrer"
         className={`p-5 rounded-lg transition-all duration-300 transform hover:-translate-y-[4px] dark:brightness-75 ${hoverClass}`}
@@ -43,7 +43,7 @@ export default function Socials() {
       </a>
 
       <a
-        href="https://www.linkedin.com/in/ayush-das-4674a1239/"
+        href="https://www.linkedin.com/in/avinash-sreedharan-a182666a/"
         target="_blank"
         rel="noopener noreferrer"
         className={`p-5 rounded-lg transition-all duration-300 transform hover:-translate-y-[4px] dark:brightness-75 ${hoverClass}`}
@@ -53,7 +53,7 @@ export default function Socials() {
       </a>
 
       <a
-        href="https://x.com/das_codes"
+        href="https://github.com/codesavinash"
         target="_blank"
         rel="noopener noreferrer"
         className={`p-5 rounded-lg transition-all duration-300 transform hover:-translate-y-[4px] dark:brightness-75 ${hoverClass}`}

@@ -13,7 +13,7 @@ import { Toaster } from "sonner";
 
 
 export const metadata: Metadata = {
-  title: "Ayush Das | Portfolio",
+  title: "Avinash Sreedharan | Portfolio",
   description: "My First Portfolio",
   
 };

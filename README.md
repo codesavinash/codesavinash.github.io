@@ -1,87 +1,79 @@
-# 🚀 Ayush Das — Developer Portfolio
+🚀 Avinash Sreedharan — Developer Portfolio
 
-Welcome to my first ever portfolio website:  
-🌐 **Live Demo : [ayushdas.vercel.app](https://ayushdas.vercel.app)**  
-This site showcases who I am — developer, creator, and builder — in the simplest yet most impactful way.
+Welcome to my personal portfolio website!
+🌐 Live Demo: https://codesavinash.github.io
 
-![Portfolio Preview](./public/preview.png)
+This site highlights my journey as a developer, my projects, and my skills — all in a modern, interactive, and responsive interface.
 
----
+⸻
 
-## 📌 About Me
+📌 About Me
 
-Hey, I’m **Ayush Das**, currently pursuing B.Tech in Information Technology at **IIIT Una**. I love building modern web apps, exploring full-stack development, and crafting beautiful yet functional interfaces. My current tech stack revolves around the **MERN** ecosystem with a focus on **Next.js + TypeScript**.
+Hi, I’m Avinash Sreedharan. I love building web apps, exploring full-stack development, and crafting clean, functional, and responsive interfaces. My main focus is Next.js + TypeScript, with modern tools and libraries like Tailwind CSS, Framer Motion, and Lottie for animations.
 
-Beyond tech, I'm deeply passionate about fitness — documenting my journey on [Instagram](https://instagram.com/das.thetics) and applying that same discipline to coding and problem-solving.
+Beyond coding, I enjoy problem-solving, learning new technologies, and continuously improving my skill set.
 
----
+⸻
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
+	•	Framework: Next.js 15 (App Router)
+	•	Language: TypeScript
+	•	Styling: Tailwind CSS + Custom Animations
+	•	Icons & Animations: Lucide, React Icons, Lottie
+	•	Forms: EmailJS (for contact form)
+	•	Deployment: GitHub Pages
+	•	Animations: Framer Motion + Lottie
+	•	Design: Mobile-first, fully responsive, dark/light mode
 
-- **Framework:** Next.js 15 (App Router)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS + Custom Theme Tokens
-- **Icons:** Lucide, React Icons
-- **Forms & Mail:** EmailJS
-- **Deployment:** Vercel
-- **Animations:** Framer Motion
-- **Design:** Mobile-first, fully responsive, dark/light mode
+⸻
 
----
+✨ Key Features
+	•	🌗 Dark / Light Mode (auto-detect system theme)
+	•	⚡ Smooth scroll-to-section navigation
+	•	🧠 Minimalist Design with focus on usability
+	•	✨ Interactive Projects Section with modals and hover animations
+	•	📩 Fully functional Contact Form with EmailJS
+	•	🎨 Animated UI using Lottie and Framer Motion
 
-## ✨ Key Features
+⸻
 
-- 🌓 **Dark / Light Mode** (auto-detect + theme tokens)
-- ⚡ Smooth scroll-to-section navigation
-- 🧠 **Minimalist Design** with clean layout and shadows
-- ✨ **Animated Navigation** with Framer Motion
-- 📩 Working **Contact Form** via EmailJS + toast feedback
-- 💼 Projects modal with rich details and hover effects
+🧪 Running Locally
 
----
+Clone the repo and install dependencies:
 
-## 🧪 Running Locally
-
-```bash
-git clone https://github.com/Ayushdas1904/portfolio.git
-cd portfolio
+git clone https://github.com/codesavinash/codesavinash.github.io.git
+cd Avinash-portfolio
 npm install
 npm run dev
-````
 
-> Make sure to add the following environment variables in a `.env.local` file if you're using EmailJS:
+Make sure to add your environment variables in a .env.local file if using EmailJS:
 
-```env
 NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_service_id
 NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_template_id
 NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key
-```
 
----
 
-## 📬 Contact Me
+⸻
 
-If you like my work, let’s get in touch:
+📬 Contact Me
 
-* 📩 Email: [ayushdas1904@gmail.com](mailto:ayushdas1904@gmail.com)
-* 🔗 [LinkedIn](https://linkedin.com/in/ayush-das-4674a1239/)
-* 💻 [GitHub](https://github.com/Ayushdas1904)
-* 📸 [Instagram](https://instagram.com/das.thetics)
+Connect with me:
+	•	📩 Email: avinash@example.com
+	•	🔗 LinkedIn
+	•	💻 GitHub
 
----
+⸻
 
-## 📄 License
+📄 License
 
-This project is open source and free to use. Feel free to fork and build on top of it, just give credit where due.
+This project is open source. You’re free to use or fork it — just give credit where it’s due.
 
----
+⸻
 
-### 💡 Bonus Tip
+💡 Tip
 
-Want to use this portfolio as a base? Go for it. Clone it, customize it, and make it yours.
+Use this as a base for your own portfolio. Customize colors, projects, and animations to make it unique.
 
----
+⸻
 
-> Built with passion, pixels, and a little bit of 💪 gym discipline.
-
----
+Built with code, creativity, and a passion for learning.

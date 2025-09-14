@@ -6,8 +6,8 @@ import Typewriter from 'typewriter-effect';
 import scrollDownAnimation from '@/public/scroll-down.json';
 import { jetbrainsMono } from '@/app/font';
 import Image from 'next/image';
-import AyushImg from "@/public/Ayush.jpg";
-import AyushImg2 from "@/public/Ayush2.jpeg"
+import AyushImg from "@/public/Avinash.jpg";
+import AyushImg2 from "@/public/Avinash2.jpg"
 import { MapPin } from 'lucide-react';
 import Socials from '../Socials';
 import { InteractiveHoverButton } from '../ui/interactive-hover-button';
@@ -17,7 +17,7 @@ export function Home() {
     const handleDownload = () => {
         const link = document.createElement('a');
         link.href = '/resume.pdf';
-        link.download = 'Ayush_Das_Resume.pdf';
+        link.download = 'Avinash_Sreedharan_Resume.pdf';
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
@@ -30,7 +30,7 @@ export function Home() {
                 <div className="flex-1">
                     <div className="flex items-center gap-3">
                         <h1 className="text-4xl sm:text-6xl font-bold ">
-                            Hey, I&apos;m <span className='text-[#e8390d]'>Ayush</span>
+                            Hey, I&apos;m <span className='text-[#e8390d]'>Avinash</span>
                         </h1>
                         <span
                             className="text-4xl sm:text-5xl"
@@ -45,7 +45,7 @@ export function Home() {
                             👋
                         </span>
                     </div>
-                    <p className={` ${jetbrainsMono.className} flex items-center mt-4 text-[#dd431d] gap-2 text-sm sm:text-lg text-right`}> <MapPin /> Rudrapur, Uttarakhand, India</p>
+                    <p className={` ${jetbrainsMono.className} flex items-center mt-4 text-[#dd431d] gap-2 text-sm sm:text-lg text-right`}> <MapPin /> Mississauga, Ontario, Canada</p>
 
                     <span className="tailwind-wrapper mt-4 text-lg sm:text-3xl font-medium block text-left text-zinc-800 dark:text-zinc-200">
                         <Typewriter
